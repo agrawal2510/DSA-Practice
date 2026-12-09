@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/agrawal2510/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/agrawal2510/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/agrawal2510/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/agrawal2510/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/agrawal2510/DSA-Practice/tree/master/0268-missing-number) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/agrawal2510/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/agrawal2510/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/agrawal2510/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/agrawal2510/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/agrawal2510/DSA-Practice/tree/master/0242-valid-anagram) |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/agrawal2510/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0231-power-of-two](https://github.com/agrawal2510/DSA-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/agrawal2510/DSA-Practice/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/agrawal2510/DSA-Practice/tree/master/0877-stone-game) |
