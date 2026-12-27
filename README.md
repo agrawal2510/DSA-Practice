@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/agrawal2510/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/agrawal2510/DSA-Practice/tree/master/0242-valid-anagram) |
 | [1844-replace-all-digits-with-characters](https://github.com/agrawal2510/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [3894-traffic-signal-color](https://github.com/agrawal2510/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/agrawal2510/DSA-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/agrawal2510/DSA-Practice/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/agrawal2510/DSA-Practice/tree/master/0877-stone-game) |
+| [3894-traffic-signal-color](https://github.com/agrawal2510/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/agrawal2510/DSA-Practice/tree/master/0231-power-of-two) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/agrawal2510/DSA-Practice/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
